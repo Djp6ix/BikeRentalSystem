@@ -4,6 +4,7 @@ from ticket import Ticket
 from datetime import datetime
 import json
 
+
 class RentalManager:
     def __init__(self):
         self.inventory = []  # list of Bike objects
