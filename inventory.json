@@ -3,7 +3,8 @@
         "id": 1,
         "make": "Trek",
         "model": "FX 3",
-        "status": "rented",
+        "status": "available",
+        "rented_by": null,
         "hourly_rate": 7
     },
     {
@@ -11,6 +12,39 @@
         "make": "Giant",
         "model": "Escape 2",
         "status": "available",
+        "rented_by": null,
         "hourly_rate": 6
+    },
+    {
+        "id": 3,
+        "make": "Specialized",
+        "model": "Rockhopper",
+        "status": "available",
+        "rented_by": null,
+        "hourly_rate": 8
+    },
+    {
+        "id": 4,
+        "make": "Cannondale",
+        "model": "Quick 3",
+        "status": "available",
+        "rented_by": null,
+        "hourly_rate": 7
+    },
+    {
+        "id": 5,
+        "make": "Trek",
+        "model": "Marlin 5",
+        "status": "available",
+        "rented_by": null,
+        "hourly_rate": 9
+    },
+    {
+        "id": 6,
+        "make": "Giant",
+        "model": "Talon 3",
+        "status": "available",
+        "rented_by": null,
+        "hourly_rate": 8.0
     }
 ]

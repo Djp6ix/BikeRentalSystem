@@ -11,5 +11,5 @@ class Ticket:
         self.total_fee = total_fee
 
     def __repr__(self):
-        return (f"Ticket({self.id}, Bike {self.bike.id}, Customer {self.customer.id}, "
+        return (f"Ticket({self.id}, Bike {self.bike}, Customer {self.customer}, "
                 f"Start: {self.start_time}, End: {self.end_time}, Fee: ${self.total_fee})")
